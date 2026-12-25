@@ -1,7 +1,7 @@
 ---
 title: "Engineering Projects"
 description: "Browse Abdullah Khaled (akhaled247) engineering projects: FRC robotics, FTC, competition entries, PLTW coursework, and personal software."
-permalink: /projects
+permalink: /projects/
 author_profile: false
 
 feature_row_projects:
